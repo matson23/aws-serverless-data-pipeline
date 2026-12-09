@@ -1,0 +1,6 @@
+boto3
+pandas
+pyarrow
+moto[s3,dynamodb]
+pytest
+psycopg2-binary
